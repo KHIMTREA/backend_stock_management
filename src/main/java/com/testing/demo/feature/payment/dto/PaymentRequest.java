@@ -1,0 +1,20 @@
+package com.testing.demo.feature.payment.dto;
+
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Positive;
+import jakarta.validation.constraints.Size;
+
+public record PaymentRequest(
+        @NotNull(message = "Sale ID is required")
+        Long saleId,
+
+        @NotBlank(message = "Payment method is required")
+        @Size(max = 50, message = "Payment method must not exceed 50 characters")
+        String paymentMethod,
+
+        @NotNull(message = "Amount is required")
+        @Positive(message = "Amount must be greater than 0")
+        Double amount
+) {
+}

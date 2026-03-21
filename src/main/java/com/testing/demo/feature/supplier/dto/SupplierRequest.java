@@ -1,9 +1,6 @@
 package com.testing.demo.feature.supplier.dto;
 
-import com.testing.demo.domain.Status;
 import jakarta.validation.constraints.*;
-
-import java.math.BigDecimal;
 
 public record SupplierRequest(
         @NotBlank(message = "Supplier name is required")

@@ -10,15 +10,9 @@ public record PurchaseResponse(
        Long id,
         String uuid,
         Long supplierId,
-
-
-
-
-
        LocalDateTime orderDate,
        LocalDateTime createdAt,
 
-        BigDecimal totalAmount,
        Boolean status
 ) {
 

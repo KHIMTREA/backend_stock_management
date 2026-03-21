@@ -16,13 +16,12 @@ import java.util.List;
 public class Category  {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "category_id")
     private Long id;
     @Column(unique = true, length = 100)
     private String uuid;
     private String categoryName;
-    @Column(name = "category_type",nullable = false) // should be create with Enum
-    private String type;
+//    @Column(name = "category_type",nullable = false) // should be create with Enum
+//    private String type;
     @Column(columnDefinition = "TEXT")
     private String description;
 

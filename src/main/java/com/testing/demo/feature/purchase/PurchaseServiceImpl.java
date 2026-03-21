@@ -45,6 +45,7 @@ public class PurchaseServiceImpl implements PurchaseService {
         purchase.setSupplier(supplier);
         purchase.setOrderDate(now);
                 purchaseMapper.fromPurchaseRequest(purchaseRequest);
+
         purchaseRepository.save(purchase);
 
     }

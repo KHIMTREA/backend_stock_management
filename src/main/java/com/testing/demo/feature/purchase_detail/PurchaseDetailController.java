@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequiredArgsConstructor
-@RequestMapping("/api/v1/purchase_detail")
+    @RequestMapping("/api/v1/purchase_detail")
 public class PurchaseDetailController {
     private final PurchaseDetailService purchaseDetailService;
     @PostMapping()

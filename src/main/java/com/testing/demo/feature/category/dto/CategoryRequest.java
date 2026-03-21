@@ -7,8 +7,8 @@ public record CategoryRequest(
         @NotBlank
         @NotNull
         String categoryName,
-        @NotBlank
-        String type,
+//        @NotBlank
+//        String type,
         String description
 ) {
 }

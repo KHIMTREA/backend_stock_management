@@ -13,5 +13,9 @@ public record PurchaseDetailRequestUpdate(
         Long productId,
         Integer qty,
         BigDecimal price
+        ,
+
+
+        BigDecimal totalAmount
 ) {
 }

@@ -8,5 +8,5 @@ import jakarta.validation.constraints.Size;
 
 
 public record StockRequest(@NotNull Long productId, @NotNull// store FK as ID
-MovementType movementType, @NotNull Integer qty, @NotNull Referance reference) {
+MovementType movementType, @NotNull Integer qty) {
 }

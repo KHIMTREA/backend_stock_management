@@ -12,9 +12,6 @@ public record PurchaseRequestUpdate(
         Long supplierId,
 
 
-        Boolean status,
-
-
-        BigDecimal totalAmount
+        Boolean status
 ) {
 }

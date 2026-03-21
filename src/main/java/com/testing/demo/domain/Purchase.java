@@ -20,7 +20,6 @@ import java.time.LocalDateTime;
 public class Purchase {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "purchase_id")
     private Long id;
     @Column(unique = true, length = 100)
 
@@ -32,11 +31,9 @@ public class Purchase {
     @Column(name = "order_date", nullable = false)
     private LocalDateTime orderDate;
 
-    @Column(name = "status", nullable = false)
     private Boolean status;
 
-    @Column(name = "total_amount", nullable = false, precision = 15, scale = 2)
-    private BigDecimal totalAmount;
+
 
     // FK → users
 

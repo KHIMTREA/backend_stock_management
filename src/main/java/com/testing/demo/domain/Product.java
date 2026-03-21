@@ -17,7 +17,6 @@ import java.util.List;
 public class Product {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "product_id",nullable = false)
     private Long id;
     @Column(unique = true, length = 100)
     private String uuid;

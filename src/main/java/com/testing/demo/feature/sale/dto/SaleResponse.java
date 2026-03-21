@@ -1,8 +1,6 @@
 package com.testing.demo.feature.sale.dto;
 
 
-import com.testing.demo.domain.Status;
-
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
@@ -11,7 +9,7 @@ public record SaleResponse(
         Long customerId,
         String customerName,   // optional but useful in response
         LocalDateTime orderDate,
-        Status status,
+        boolean status,
         BigDecimal totalAmount
 ) {
 

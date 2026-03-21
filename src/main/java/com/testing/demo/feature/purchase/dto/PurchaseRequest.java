@@ -12,11 +12,8 @@ public record PurchaseRequest(
 
 
         @NotNull(message = "Status is required")
-        Boolean status,
+        boolean status
 
-        @NotNull(message = "Total amount is required")
-        @DecimalMin(value = "0.01", message = "Total amount must be greater than 0")
-        @Digits(integer = 13, fraction = 2, message = "Invalid amount format")
-        BigDecimal totalAmount
+
 ) {
 }

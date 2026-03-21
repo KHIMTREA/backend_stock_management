@@ -16,7 +16,6 @@ import java.time.LocalDateTime;
 public class Supplier{
     @jakarta.persistence.Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "supplier_id")
     private Long id;
     @Column(unique = true, length = 100)
     private String uuid;

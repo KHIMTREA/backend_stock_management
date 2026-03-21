@@ -15,6 +15,10 @@ public record PurchaseDetailResponse(
         Long productId,
         Integer qty,
         BigDecimal price
+        ,
+
+
+        BigDecimal totalAmount
 ) {
 
 }

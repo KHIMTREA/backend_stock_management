@@ -7,7 +7,7 @@ public record CategoryResponse(
         Long id,
         String uuid,
         String categoryName,
-        String type,
+//        String type,
         String description
 ) {
 

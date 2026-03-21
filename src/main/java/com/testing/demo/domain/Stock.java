@@ -15,7 +15,6 @@ import java.time.LocalDateTime;
 public class Stock {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "stock_id")
     private Long id;
     @Column(unique = true, length = 100)
     private String uuid;
@@ -29,9 +28,7 @@ public class Stock {
 
     @Column(nullable = false)
     private Integer qty;
-    @Enumerated(EnumType.STRING)
-    @Column(name = "reference", nullable = false)
-    private Referance reference; // PO, SO, ADJ
+
 
     @Column(name = "created_at")
     private LocalDateTime createdAt;

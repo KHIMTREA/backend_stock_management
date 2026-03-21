@@ -9,7 +9,7 @@ public record StockResponse(
         Long productId,            // store FK as ID
         MovementType movementType,
         Integer qty,
-        String reference,
+
         LocalDateTime createdAt
 ) {
 }

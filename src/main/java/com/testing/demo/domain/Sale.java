@@ -36,10 +36,7 @@ public class Sale {
 
     @Column(name = "order_date", nullable = false)
     private LocalDateTime orderDate;
-
-    @Enumerated(EnumType.STRING)
-    @Column(nullable = false, length = 20)
-    private Status status;
+    private boolean status;
     @Column(name = "total_amount", nullable = false, precision = 12, scale = 2)
     private BigDecimal totalAmount;
 }
